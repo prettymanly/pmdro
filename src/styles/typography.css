@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  /* Font Families */
+  --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Type Scale */
+  --type-display: clamp(4rem, 10vw, 8rem);  /* Timer display */
+  --type-title: 2rem;                       /* Section titles */
+  --type-large: 1.25rem;                    /* Large text, important UI */
+  --type-body: 1rem;                        /* Body text */
+  --type-small: 0.875rem;                   /* Small text, captions */
+  --type-tiny: 0.75rem;                     /* Tiny text, metadata */
+
+  /* Line Heights */
+  --line-height-tight: 1.1;    /* Display text */
+  --line-height-normal: 1.5;   /* Body text */
+  --line-height-relaxed: 1.75; /* Readable text */
+
+  /* Letter Spacing */
+  --tracking-tight: -0.02em;   /* Display text */
+  --tracking-normal: 0;        /* Body text */
+  --tracking-wide: 0.05em;     /* All caps text */
+
+  /* Font Weights */
+  --weight-normal: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+}
+
+/* Utility Classes */
+.display {
+  font-family: var(--font-mono);
+  font-size: var(--type-display);
+  line-height: var(--line-height-tight);
+  letter-spacing: var(--tracking-tight);
+  font-weight: var(--weight-medium);
+}
+
+.title {
+  font-family: var(--font-primary);
+  font-size: var(--type-title);
+  line-height: var(--line-height-tight);
+  letter-spacing: var(--tracking-tight);
+  font-weight: var(--weight-semibold);
+}
+
+.body {
+  font-family: var(--font-primary);
+  font-size: var(--type-body);
+  line-height: var(--line-height-normal);
+  letter-spacing: var(--tracking-normal);
+  font-weight: var(--weight-normal);
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-size: var(--type-body);
+  line-height: var(--line-height-normal);
+  letter-spacing: var(--tracking-normal);
+  font-weight: var(--weight-normal);
+}
