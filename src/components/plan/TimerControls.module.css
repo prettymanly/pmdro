@@ -1,0 +1,136 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.startButton {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #828282;
+  border: none;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.startButton:active {
+  transform: translateY(1px) scale(0.99);
+}
+
+.startButton::before {
+  content: '';
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: linear-gradient(203.35deg, #FFAE8A 13.08%, #FF4D00 50%);
+}
+
+.startButton::after {
+  content: '';
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: linear-gradient(211.37deg, #FF4D00 29.32%, #FF8F5E 111.19%);
+}
+
+.greyButton {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #828282;
+  border: none;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.greyButton:active {
+  transform: translateY(1px) scale(0.99);
+}
+
+.greyButton::before {
+  content: '';
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: linear-gradient(208.57deg, #FFFFFF 13.25%, #303030 87.35%);
+}
+
+.greyButton::after {
+  content: '';
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: linear-gradient(26.68deg, #D6D6D6 9.62%, #B3B3B3 88.54%);
+}
+
+.label {
+  font-family: var(--font-primary);
+  font-size: 14px;
+  font-weight: 600;
+  color: #000000;
+  position: absolute;
+  top: -24px;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  z-index: 1;
+}
+
+/* Pause Icon */
+.pauseIcon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  gap: 2px;
+  z-index: 1;
+}
+
+.pauseBar {
+  width: 3px;
+  height: 12px;
+  background: #000000;
+  border-radius: 1px;
+}
+
+/* Next Icon */
+.nextIcon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  gap: 1px;
+  z-index: 1;
+}
+
+.nextArrow {
+  width: 0;
+  height: 0;
+  border-left: 4px solid #000000;
+  border-top: 3px solid transparent;
+  border-bottom: 3px solid transparent;
+}

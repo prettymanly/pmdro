@@ -1,0 +1,7 @@
+@font-face {
+  font-family: 'Tungsten';
+  src: url('../assets/fonts/Tungsten-Light.woff2') format('woff2');
+  font-weight: 375;
+  font-style: normal;
+  font-display: swap;
+} 

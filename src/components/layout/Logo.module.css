@@ -1,0 +1,11 @@
+.logo {
+  position: absolute;
+  top: -30px;
+  left: 33px;
+  z-index: 10;
+}
+
+.logoImage {
+  height: 60px;
+  width: auto;
+} 

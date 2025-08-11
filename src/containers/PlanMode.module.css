@@ -1,0 +1,146 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  position: relative;
+}
+
+.timerSection {
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  background: var(--color-background);
+  padding: 2rem 0;
+  z-index: 5;
+}
+
+.timerDisplay {
+  flex: 1;
+  background: #FFFFFF;
+  border: 1px solid #CCCCCC;
+  padding: 2rem;
+  position: relative;
+  height: 325px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 
+    inset 0 8px 16px rgba(0, 0, 0, 0.1),
+    inset 8px 0 16px rgba(0, 0, 0, 0.1),
+    inset -8px 0 16px rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.timerDisplay::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 40px;
+  background: linear-gradient(180deg, rgba(217, 217, 217, 0) 0%, #D9D9D9 100%);
+  opacity: 0.3;
+}
+
+.progressBar {
+  position: absolute;
+  left: 40px;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: #FF0000;
+  border-radius: 2px;
+  z-index: 10;
+  box-shadow: -3px 0 2px rgba(0, 0, 0, 0.4);
+}
+
+.time {
+  font-family: 'Bebas Neue', var(--font-mono);
+  font-size: 320px;
+  color: #000000;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  position: relative;
+  z-index: 1;
+  font-weight: 400;
+}
+
+.counterLine {
+  position: absolute;
+  bottom: 25px;
+  left: 40px;
+  right: 40px;
+  height: 2px;
+  background: #999999;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.modeLabel {
+  position: absolute;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  color: #666;
+  z-index: 2;
+}
+
+.counterSegment {
+  width: 2px;
+  height: 12px;
+  background: #999999;
+  position: relative;
+  top: 2px;
+}
+
+.counterSegment:first-child,
+.counterSegment:last-child {
+  background: transparent;
+}
+
+.taskSection {
+  padding: 0 3rem;
+  margin-top: 2rem;
+  flex: 1;
+}
+
+/* Paper feed styling */
+.paperFeedWrapper {
+  position: relative;
+  margin-top: 0.25rem;
+}
+
+.feedSlot {
+  height: 12px;
+  background: #0F0F0F;
+  margin: 0 3rem 0.25rem 3rem;
+  border-radius: 4px;
+}
+
+.paperSheet {
+  background: #FFFFFF;
+  box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+  margin: 0 3rem;
+  border-radius: 6px;
+  padding: 1rem 0;
+}
+
+.currentTaskBelow {
+  width: 100%;
+  text-align: center;
+  margin-top: 0.75rem;
+  padding: 0.5rem 0;
+  font-size: 18px;
+  font-weight: 500;
+  color: #333;
+}

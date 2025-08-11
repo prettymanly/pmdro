@@ -1,10 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap');
+@import '@fontsource/bebas-neue';
 
 :root {
   /* Font Families */
   --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-display: 'Bebas Neue', var(--font-mono);
 
   /* Type Scale */
   --type-display: clamp(4rem, 10vw, 8rem);  /* Timer display */
@@ -32,7 +34,7 @@
 
 /* Utility Classes */
 .display {
-  font-family: var(--font-mono);
+  font-family: var(--font-display);
   font-size: var(--type-display);
   line-height: var(--line-height-tight);
   letter-spacing: var(--tracking-tight);

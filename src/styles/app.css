@@ -1,0 +1,118 @@
+/* App Container */
+.app {
+  min-height: 100vh;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  transition: background-color var(--transition-normal);
+  position: relative;
+  overflow-y: auto;
+}
+
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Main Content */
+.main-content {
+  min-height: 100vh;
+  padding-top: 120px; /* Space for logo */
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.theme-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  width: 64px;
+  height: 32px;
+  border-radius: 32px;
+  background: linear-gradient(208.57deg, #FFFFFF 13.25%, #303030 87.35%);
+  border: none;
+  cursor: pointer;
+  z-index: 10;
+  padding: 0;
+  transition: transform var(--transition-fast);
+  position: fixed;
+}
+
+.theme-toggle .toggle-knob {
+  position: absolute;
+  top: 50%;
+  left: 6px;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: linear-gradient(26.68deg, #D6D6D6 9.62%, #B3B3B3 88.54%);
+  transition: left var(--transition-normal);
+}
+
+[data-theme='dark'] .theme-toggle .toggle-knob {
+  left: 34px;
+}
+
+.mode-container {
+  text-align: center;
+  max-width: 600px;
+  width: 100%;
+  padding: 2rem;
+}
+
+/* Plan Mode */
+.plan-mode {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Work Mode */
+.work-mode {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Debug Controls */
+.debug-controls {
+  background: var(--color-surface);
+  padding: 0.5rem;
+  border-radius: var(--radius-normal);
+  box-shadow: var(--shadow-normal);
+}
+
+.debug-controls select,
+.debug-controls button {
+  padding: 0.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-small);
+  background: var(--color-background);
+  color: var(--color-text);
+  font-size: var(--type-small);
+}
+
+.debug-controls button {
+  margin-left: 0.5rem;
+}
+
+/* Transitions */
+.mode-container {
+  opacity: 0;
+  animation: fadeIn var(--transition-normal) forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+} 

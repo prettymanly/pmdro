@@ -1,0 +1,22 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+.primary, .secondary {
+  width: 160px;
+  height: 40px;
+  border-radius: 9999px;
+  border: 1px solid #CFCFCF;
+  background: #F3F3F3;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #151515;
+}
+
+

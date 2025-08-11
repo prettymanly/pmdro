@@ -1,0 +1,47 @@
+.startButton {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #828282;
+  border: none;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.startButton::before {
+  content: '';
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: linear-gradient(203.35deg, #FFAE8A 13.08%, #FF4D00 50%);
+}
+
+.startButton::after {
+  content: '';
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: linear-gradient(211.37deg, #FF4D00 29.32%, #FF8F5E 111.19%);
+}
+
+.label {
+  font-family: var(--font-primary);
+  font-size: 14px;
+  font-weight: 600;
+  color: #000000;
+  position: absolute;
+  top: -24px;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+} 

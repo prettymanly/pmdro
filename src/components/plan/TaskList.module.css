@@ -1,0 +1,123 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+}
+
+.taskRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  transition: all var(--transition-normal);
+}
+
+.taskInput {
+  flex: 1;
+  background: none;
+  border: none;
+  font-family: var(--font-primary);
+  font-size: 24px;
+  line-height: 1.2;
+  color: #151515;
+  padding: 0;
+  margin: 0;
+  margin-left: -45px;
+  width: 100%;
+  font-weight: 400;
+  transition: all var(--transition-normal);
+}
+
+.taskInput::placeholder {
+  color: #ACACAC;
+  font-weight: 400;
+}
+
+.taskInput:focus {
+  outline: none;
+}
+
+.cycleControls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: 0;
+  margin-right: 46px;
+  opacity: 0.5;
+  transition: opacity var(--transition-normal);
+}
+
+.cycleCount {
+  font-family: var(--font-primary);
+  font-size: 24px;
+  line-height: 1.2;
+  color: #151515;
+  min-width: 2ch;
+  text-align: right;
+}
+
+.cycleButton {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #DBDBDB;
+  color: #373737;
+  font-size: 18px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-normal);
+  position: relative;
+  border: none;
+  padding: 0;
+}
+
+.cycleButton::before {
+  content: '';
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: linear-gradient(208.57deg, #FFFFFF 13.25%, #303030 87.35%);
+}
+
+.cycleButton::after {
+  content: '';
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: linear-gradient(26.68deg, #D6D6D6 9.62%, #B3B3B3 88.54%);
+}
+
+.cycleButton span {
+  position: relative;
+  z-index: 1;
+}
+
+/* Selected state */
+.selected .taskInput {
+  color: #151515;
+  font-weight: 600;
+}
+
+.selected .cycleControls {
+  opacity: 1;
+}
+
+/* Hover states */
+.taskRow:hover .cycleControls {
+  opacity: 0.8;
+}
+
+.cycleButton:hover::after {
+  background: linear-gradient(26.68deg, #E6E6E6 9.62%, #C3C3C3 88.54%);
+} 

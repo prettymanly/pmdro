@@ -1,0 +1,75 @@
+.container {
+  display: flex;
+  gap: 2rem;
+  width: 100%;
+  padding: 2rem;
+  background: var(--color-surface);
+  border: 2px solid var(--color-border);
+  box-shadow: var(--shadow-inset);
+}
+
+.preset {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: var(--gradient-button);
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-normal);
+  position: relative;
+  width: 128px;
+  height: 128px;
+  transition: all var(--transition-normal);
+}
+
+.preset::after {
+  content: '';
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  right: 4px;
+  bottom: 4px;
+  border-radius: var(--radius-full);
+  background: var(--gradient-dial);
+  z-index: 0;
+}
+
+.preset.active::after {
+  background: var(--gradient-active);
+}
+
+.time {
+  font-family: var(--font-mono);
+  font-size: var(--type-large);
+  font-weight: var(--weight-medium);
+  color: var(--color-text);
+  position: relative;
+  z-index: 1;
+  margin-bottom: 0.25rem;
+}
+
+.unit {
+  font-size: var(--type-small);
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+  position: relative;
+  z-index: 1;
+}
+
+/* Hover State */
+.preset:hover {
+  transform: scale(1.05);
+}
+
+/* Active/Selected State */
+.preset.active {
+  box-shadow: var(--shadow-prominent);
+}
+
+.preset.active .time,
+.preset.active .unit {
+  color: #FF4D00;
+} 
